@@ -1,0 +1,202 @@
+.booking {
+  background: var(--color-bg);
+}
+
+.bookingGrid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* ===== Form Side ===== */
+.formSide {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.formSection {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.formSectionTitle {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  color: var(--color-text);
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.submitBtn {
+  width: 100%;
+  padding: 0.9rem 2rem;
+  font-size: 0.95rem;
+  margin-top: 0.5rem;
+}
+
+.submitNote {
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--color-text-light);
+  margin-top: 0.75rem;
+}
+
+/* ===== Summary Side ===== */
+.summarySide {
+  position: sticky;
+  top: calc(var(--header-total-height) + 2rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.summaryCard {
+  background: var(--color-primary);
+  color: var(--color-text-on-primary);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+}
+
+.summaryTitle {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  color: var(--color-text-on-primary);
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+  font-size: 0.92rem;
+}
+
+.summaryRow span {
+  opacity: 0.8;
+}
+
+.summaryRow strong {
+  font-weight: 600;
+}
+
+.discountRow {
+  color: #90ee90;
+}
+
+.summaryDivider {
+  width: 100%;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.15);
+  margin: 0.5rem 0;
+}
+
+.totalRow {
+  font-size: 1.05rem;
+}
+
+.totalRow strong {
+  font-size: 1.3rem;
+  font-family: var(--font-heading);
+  color: var(--color-accent-light);
+}
+
+/* Why Book Direct */
+.whyBookCard {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+}
+
+.whyBookCard h3 {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  color: var(--color-text);
+  margin-bottom: 1rem;
+}
+
+.whyBookCard ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.whyBookCard li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+}
+
+.whyBookCard li svg {
+  flex-shrink: 0;
+}
+
+/* House Rules */
+.rulesCard {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+}
+
+.rulesCard h3 {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  color: var(--color-text);
+  margin-bottom: 1rem;
+}
+
+.rulesCard ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.rulesCard li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+}
+
+.rulesCard li svg {
+  flex-shrink: 0;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 1024px) {
+  .bookingGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .summarySide {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .formRow {
+    grid-template-columns: 1fr;
+  }
+}
