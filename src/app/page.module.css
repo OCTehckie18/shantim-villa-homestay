@@ -767,3 +767,26 @@
     text-align: center;
   }
 }
+
+/* ===== VIDEO TOUR SECTION ===== */
+.videoTour {
+  background: var(--color-bg);
+}
+
+.videoWrapper {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--color-border-light);
+  line-height: 0;
+}
+
+.promoVideo {
+  width: 100%;
+  height: auto;
+  display: block;
+}

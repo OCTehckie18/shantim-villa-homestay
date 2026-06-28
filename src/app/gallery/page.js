@@ -7,9 +7,15 @@ import styles from "./page.module.css";
 const categories = ["All Photos", "Rooms", "Common Areas", "Exterior"];
 
 const photos = [
-  { src: "/images/room-view.jpeg", category: "Rooms", alt: "Master Bedroom with double bed and seating area" },
-  { src: "/images/room-view-2.jpeg", category: "Rooms", alt: "Guest bedroom with comfortable furnishings" },
   { src: "/images/main-entrance-view.jpeg", category: "Exterior", alt: "Main entrance with covered parking" },
+  { src: "/images/room-view.jpeg", category: "Rooms", alt: "Guest bedroom with comfortable furnishings" },
+  { src: "/images/room-view-2.jpeg", category: "Rooms", alt: "Master Bedroom with double bed and seating area" },
+  { src: "/images/room-view-3.jpeg", category: "Rooms", alt: "Family bedroom offering extra space" },
+  { src: "/images/room-view-4.jpeg", category: "Rooms", alt: "Well-appointed bedroom interior" },
+  { src: "/images/room-view-5.jpeg", category: "Rooms", alt: "Cozy bedroom setting" },
+  { src: "/images/room-nonac.jpeg", category: "Rooms", alt: "Standard bedroom providing a peaceful retreat" },
+  { src: "/images/kitchen.jpeg", category: "Common Areas", alt: "Fully equipped modern kitchen" },
+  { src: "/images/toilet-w-bathtub.jpeg", category: "Common Areas", alt: "Clean modern bathroom with bathtub" },
   { src: "/images/information-pallete.jpeg", category: "Common Areas", alt: "Villa information and room views" },
   { src: "/images/house-rules.jpeg", category: "Common Areas", alt: "House rules and guest information" },
 ];

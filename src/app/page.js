@@ -8,6 +8,7 @@ import styles from "./page.module.css";
 const heroSlides = [
   { src: "/images/main-entrance-view.jpeg", label: "Main Entrance" },
   { src: "/images/room-view.jpeg", label: "Spacious Rooms" },
+  { src: "/images/kitchen.jpeg", label: "Fully Equipped Kitchen" },
   { src: "/images/room-view-2.jpeg", label: "Cozy Interiors" },
 ];
 
@@ -218,6 +219,27 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* ===== VIDEO TOUR SECTION ===== */}
+      <section className={`section ${styles.videoTour}`}>
+        <div className="container">
+          <div className={`section-header ${styles.animateOnScroll}`}>
+            <h2>Take a Virtual Tour</h2>
+            <div className="section-divider"><span>✦</span></div>
+            <p>Experience the beauty and comfort of Shantim Villa</p>
+          </div>
+          <div className={`${styles.videoWrapper} ${styles.animateOnScroll}`}>
+            <video 
+              controls 
+              className={styles.promoVideo} 
+              poster="/images/main-entrance-view.jpeg"
+            >
+              <source src="/videos/promovideo.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        </div>
+      </section>
+
       {/* ===== ABOUT SECTION ===== */}
       <section className={`section ${styles.about}`}>
         <div className={`container ${styles.aboutGrid}`}>
@@ -298,19 +320,19 @@ export default function HomePage() {
 
             <div className={styles.highlightCard}>
               <div className={styles.highlightImageWrap}>
-                <Image src="/images/room-view-2.jpeg" alt="Living Area" fill style={{ objectFit: "cover" }} sizes="(max-width: 768px) 100vw, 33vw" />
+                <Image src="/images/kitchen.jpeg" alt="Fully Equipped Kitchen" fill style={{ objectFit: "cover" }} sizes="(max-width: 768px) 100vw, 33vw" />
               </div>
               <div className={styles.highlightContent}>
-                <h3>Living & Dining Area</h3>
-                <p>Spacious hall with comfortable seating, dining area, and smart TV for entertainment during your stay.</p>
+                <h3>Fully Equipped Kitchen</h3>
+                <p>Prepare your own meals in our spacious kitchen featuring a stove, refrigerator, cookware, and dining essentials.</p>
                 <div className={styles.highlightMeta}>
                   <span>
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-                    Smart TV
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+                    Cookware
                   </span>
                   <span>
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                    24/7 Access
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                    Dining Area
                   </span>
                 </div>
               </div>
@@ -318,19 +340,19 @@ export default function HomePage() {
 
             <div className={styles.highlightCard}>
               <div className={styles.highlightImageWrap}>
-                <Image src="/images/main-entrance-view.jpeg" alt="Exterior & Parking" fill style={{ objectFit: "cover" }} sizes="(max-width: 768px) 100vw, 33vw" />
+                <Image src="/images/toilet-w-bathtub.jpeg" alt="Modern Bathrooms" fill style={{ objectFit: "cover" }} sizes="(max-width: 768px) 100vw, 33vw" />
               </div>
               <div className={styles.highlightContent}>
-                <h3>Covered Parking & Entrance</h3>
-                <p>Secure covered parking for vehicles, well-lit entrance, and a welcoming atmosphere from the moment you arrive.</p>
+                <h3>Modern Bathrooms</h3>
+                <p>3 clean and hygienic bathrooms featuring modern fittings, western toilets, and a relaxing bathtub.</p>
                 <div className={styles.highlightMeta}>
                   <span>
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="1" y="12" width="22" height="7" rx="2"/><path d="M5 12V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v5"/></svg>
-                    Free Parking
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+                    Hygienic
                   </span>
                   <span>
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-                    Secure
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M4.5 12.5l8-8a4.95 4.95 0 0 1 7 7l-8 8a4.95 4.95 0 0 1-7-7z"/><path d="M8.5 8.5l7 7"/></svg>
+                    Bathtub
                   </span>
                 </div>
               </div>
