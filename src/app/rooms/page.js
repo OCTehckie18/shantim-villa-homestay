@@ -34,6 +34,19 @@ const rooms = [
     priceNote: "Part of full villa booking",
   },
   {
+    name: "Deluxe Bedroom",
+    subtitle: "Premium comfort with attached bath",
+    image: "/images/room-view-4.jpeg",
+    desc: "A beautifully appointed premium bedroom offering an elegant stay. Features a comfortable double bed, modern decor, ample natural light, and the added convenience of an attached bathroom.",
+    guests: "Up to 2 Guests",
+    beds: "1 Double Bed",
+    baths: "Attached Bathroom",
+    amenities: ["AC", "Free WiFi", "Attached Bath", "Wardrobe", "Natural Light"],
+    price: "Included",
+    priceNote: "Part of full villa booking",
+    specialBadge: "Attached Bath",
+  },
+  {
     name: "Family Bedroom",
     subtitle: "Bright & spacious",
     image: "/images/room-view-3.jpeg",
@@ -116,6 +129,7 @@ export default function RoomsPage() {
                   sizes="(max-width: 768px) 100vw, 50vw"
                 />
                 {room.featured && <span className={styles.featuredBadge}>Recommended</span>}
+                {room.specialBadge && <span className={styles.specialBadge}>{room.specialBadge}</span>}
               </div>
 
               <div className={styles.roomDetails}>
