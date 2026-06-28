@@ -1,14 +1,13 @@
 "use client";
 
 import { useState } from "react";
+import { siteConfig } from "../config";
 import styles from "./WhatsAppFloat.module.css";
 
 export default function WhatsAppFloat() {
   const [showTooltip, setShowTooltip] = useState(false);
 
-  const message = encodeURIComponent(
-    "Hello! I'm interested in booking Shantim Villa Homestay. Could you please share availability and details?"
-  );
+  const message = encodeURIComponent(siteConfig.contact.whatsappMessage);
 
   return (
     <div className={styles.wrapper}>
@@ -18,7 +17,7 @@ export default function WhatsAppFloat() {
         </div>
       )}
       <a
-        href={`https://wa.me/917002766697?text=${message}`}
+        href={`https://wa.me/${siteConfig.contact.whatsappNumber}?text=${message}`}
         target="_blank"
         rel="noopener noreferrer"
         className={styles.button}
@@ -32,7 +31,7 @@ export default function WhatsAppFloat() {
       </a>
       {/* Second WhatsApp number */}
       <a
-        href={`https://wa.me/916001802175?text=${message}`}
+        href={`https://wa.me/${siteConfig.contact.whatsappNumber2}?text=${message}`}
         target="_blank"
         rel="noopener noreferrer"
         className={`${styles.button} ${styles.buttonSecondary}`}

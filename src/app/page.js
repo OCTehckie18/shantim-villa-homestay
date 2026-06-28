@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { siteConfig } from "../config";
 import styles from "./page.module.css";
 
 const heroSlides = [
@@ -469,7 +470,7 @@ export default function HomePage() {
               Book Your Stay
             </Link>
             <a
-              href="https://wa.me/917002766697?text=Hello!%20I'm%20interested%20in%20booking%20Shantim%20Villa%20Homestay."
+              href={`https://wa.me/${siteConfig.contact.whatsappNumber}?text=${encodeURIComponent(siteConfig.contact.whatsappMessage)}`}
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-whatsapp"

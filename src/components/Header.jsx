@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { siteConfig } from "../config";
 import styles from "./Header.module.css";
 
 const navLinks = [
@@ -38,19 +39,19 @@ export default function Header() {
       <div className={styles.topBar}>
         <div className={`container ${styles.topBarInner}`}>
           <div className={styles.topBarLeft}>
-            <a href="tel:+917002766697" className={styles.topBarLink}>
+            <a href={`tel:${siteConfig.contact.phone1Plain}`} className={styles.topBarLink}>
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              +91 70027 66697
+              {siteConfig.contact.phone1}
             </a>
             <span className={styles.topBarSep}>|</span>
-            <a href="tel:+916001802175" className={styles.topBarLink}>
-              +91 60018 02175
+            <a href={`tel:${siteConfig.contact.phone2Plain}`} className={styles.topBarLink}>
+              {siteConfig.contact.phone2}
             </a>
           </div>
           <div className={styles.topBarRight}>
-            <a href="mailto:shantimvilla@gmail.com" className={styles.topBarLink}>
+            <a href={`mailto:${siteConfig.contact.email}`} className={styles.topBarLink}>
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              shantimvilla@gmail.com
+              {siteConfig.contact.email}
             </a>
           </div>
         </div>
@@ -133,8 +134,8 @@ export default function Header() {
           </Link>
         </div>
         <div className={styles.mobileDrawerFooter}>
-          <a href="tel:+917002766697">+91 70027 66697</a>
-          <a href="mailto:shantimvilla@gmail.com">shantimvilla@gmail.com</a>
+          <a href={`tel:${siteConfig.contact.phone1Plain}`}>{siteConfig.contact.phone1}</a>
+          <a href={`mailto:${siteConfig.contact.email}`}>{siteConfig.contact.email}</a>
         </div>
       </div>
     </header>

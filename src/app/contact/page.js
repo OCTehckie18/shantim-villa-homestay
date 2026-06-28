@@ -1,8 +1,9 @@
+import { siteConfig } from "../../config";
 import styles from "./page.module.css";
 
 export const metadata = {
   title: "Contact & Location — Shantim Villa Homestay",
-  description: "Get in touch with Shantim Villa Homestay. Located at Joymati Nagar, Pandu, Guwahati, Assam. Call +91 70027 66697 or +91 60018 02175.",
+  description: `Get in touch with Shantim Villa Homestay. Located at Joymati Nagar, Pandu, Guwahati, Assam. Call ${siteConfig.contact.phone1} or ${siteConfig.contact.phone2}.`,
 };
 
 export default function ContactPage() {
@@ -27,10 +28,10 @@ export default function ContactPage() {
               <h3>Reservations</h3>
               <p className={styles.cardSubtext}>Available 24/7 for bookings & queries</p>
               <div className={styles.phoneNumbers}>
-                <a href="tel:+917002766697" className={styles.phoneNumber}>+91 70027 66697</a>
-                <a href="tel:+916001802175" className={styles.phoneNumber}>+91 60018 02175</a>
+                <a href={`tel:${siteConfig.contact.phone1Plain}`} className={styles.phoneNumber}>{siteConfig.contact.phone1}</a>
+                <a href={`tel:${siteConfig.contact.phone2Plain}`} className={styles.phoneNumber}>{siteConfig.contact.phone2}</a>
               </div>
-              <a href="tel:+917002766697" className="btn btn-outline">
+              <a href={`tel:${siteConfig.contact.phone1Plain}`} className="btn btn-outline">
                 Call Now
               </a>
             </div>
@@ -46,7 +47,7 @@ export default function ContactPage() {
               <p className={styles.cardSubtext}>Quick responses & instant confirmations</p>
               <div className={styles.whatsappButtons}>
                 <a
-                  href="https://wa.me/917002766697?text=Hello!%20I'm%20interested%20in%20booking%20Shantim%20Villa%20Homestay."
+                  href={`https://wa.me/${siteConfig.contact.whatsappNumber}?text=${encodeURIComponent(siteConfig.contact.whatsappMessage)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn btn-whatsapp"
@@ -54,12 +55,12 @@ export default function ContactPage() {
                   Chat on WhatsApp
                 </a>
                 <a
-                  href="https://wa.me/916001802175?text=Hello!%20I'm%20interested%20in%20booking%20Shantim%20Villa%20Homestay."
+                  href={`https://wa.me/${siteConfig.contact.whatsappNumber2}?text=${encodeURIComponent(siteConfig.contact.whatsappMessage)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className={`btn btn-outline ${styles.secondaryWa}`}
                 >
-                  Alternate: +91 60018 02175
+                  Alternate: {siteConfig.contact.phone2}
                 </a>
               </div>
             </div>
@@ -74,8 +75,8 @@ export default function ContactPage() {
               </div>
               <h3>Email</h3>
               <p className={styles.cardSubtext}>For detailed enquiries and group bookings</p>
-              <a href="mailto:shantimvilla@gmail.com" className={styles.emailLink}>
-                shantimvilla@gmail.com
+              <a href={`mailto:${siteConfig.contact.email}`} className={styles.emailLink}>
+                {siteConfig.contact.email}
               </a>
             </div>
 

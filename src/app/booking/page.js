@@ -2,6 +2,7 @@
 
 import { useState, useEffect, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
+import { siteConfig } from "../../config";
 import styles from "./page.module.css";
 
 const PRICE_PER_NIGHT = 8000;
@@ -83,7 +84,7 @@ ${form.specialNotes ? `*Special Notes:*\n${form.specialNotes}` : ""}
 Please confirm availability. Thank you!`;
 
     const encoded = encodeURIComponent(message);
-    window.open(`https://wa.me/917002766697?text=${encoded}`, "_blank");
+    window.open(`https://wa.me/${siteConfig.contact.whatsappNumber}?text=${encoded}`, "_blank");
   };
 
   return (
