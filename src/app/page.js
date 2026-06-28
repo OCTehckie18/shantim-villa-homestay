@@ -7,9 +7,9 @@ import styles from "./page.module.css";
 
 const heroSlides = [
   { src: "/images/main-entrance-view.jpeg", label: "Main Entrance" },
-  { src: "/images/room-view.jpeg", label: "Spacious Rooms" },
+  { src: "/images/living.jpeg", label: "Spacious Living Area" },
   { src: "/images/kitchen.jpeg", label: "Fully Equipped Kitchen" },
-  { src: "/images/room-view-2.jpeg", label: "Cozy Interiors" },
+  { src: "/images/room-view.jpeg", label: "Cozy Interiors" },
 ];
 
 const services = [

@@ -14,6 +14,7 @@ const photos = [
   { src: "/images/room-view-4.jpeg", category: "Rooms", alt: "Well-appointed bedroom interior" },
   { src: "/images/room-view-5.jpeg", category: "Rooms", alt: "Cozy bedroom setting" },
   { src: "/images/room-nonac.jpeg", category: "Rooms", alt: "Standard bedroom providing a peaceful retreat" },
+  { src: "/images/living.jpeg", category: "Common Areas", alt: "Spacious living room with comfortable seating" },
   { src: "/images/kitchen.jpeg", category: "Common Areas", alt: "Fully equipped modern kitchen" },
   { src: "/images/toilet-w-bathtub.jpeg", category: "Common Areas", alt: "Clean modern bathroom with bathtub" },
   { src: "/images/information-pallete.jpeg", category: "Common Areas", alt: "Villa information and room views" },

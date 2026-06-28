@@ -12,7 +12,6 @@
 
 # testing
 /coverage
-/content
 
 # next.js
 /.next/
@@ -40,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# User provided content directory (assets copied to public/)
+/content

@@ -58,6 +58,18 @@ const rooms = [
     priceNote: "Part of full villa booking",
   },
   {
+    name: "Living Room",
+    subtitle: "Comfortable gathering space",
+    image: "/images/living.jpeg",
+    desc: "A spacious living area perfect for relaxing with family or group activities. Features plush seating and a smart TV for entertainment.",
+    guests: "Common Area",
+    beds: "N/A",
+    baths: "N/A",
+    amenities: ["Smart TV", "Air Conditioning", "Comfortable Seating", "Free WiFi"],
+    price: "Included",
+    priceNote: "Available to all guests",
+  },
+  {
     name: "Kitchen & Dining",
     subtitle: "Fully equipped for your needs",
     image: "/images/kitchen.jpeg",
